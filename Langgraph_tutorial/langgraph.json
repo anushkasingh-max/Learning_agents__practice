@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "default": "app.graph:app"
+  },
+  "dependencies": ["."]
+}
