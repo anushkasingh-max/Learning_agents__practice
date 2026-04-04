@@ -1,6 +1,0 @@
-{
-  "graphs": {
-    "qa-agent": "./graph.py:graph"
-  },
-   "dependencies": ["."]
-}
